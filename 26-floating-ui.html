@@ -1,0 +1,35 @@
+<!-- ============================================================
+  [26] FLOATING UI - 맨 위로 / 플로팅 채팅 / 상담 버튼
+  ============================================================
+  수정 가이드:
+    - .floating-btn 한 개 = 액션 버튼 1개
+    - 위치: fixed 처리되어 main.js 없이도 동작
+    - 버튼 텍스트·아이콘 수정 가능
+============================================================ -->
+
+<!-- 맨 위로 버튼 -->
+<button id="btn-back-top" class="floating-btn btn-top" aria-label="맨 위로">
+  ▲
+</button>
+
+<!-- 플로팅 상담/채팅 버튼 그룹 -->
+<div class="floating-cluster">
+  <button class="floating-btn btn-chat" onclick="alert('실시간 채팅 연결 (담당자 배정까지 1~2분 소요)')">
+    💬 <span>실시간 상담</span>
+  </button>
+  <button class="floating-btn btn-call" onclick="alert('전화 상담 연결 (평일 09~22시, 주말 10~18시)')">
+    📞 <span>전화 상담</span>
+  </button>
+</div>
+
+<!-- 응급 핫라인 띠 (필요 시 노출) -->
+<div class="emergency-bar" id="emergency-bar">
+  <div class="container">
+    <div class="em-left">
+      <span class="em-pulse">●</span>
+      <strong>24시간 장례 응급 핫라인</strong>
+      <span class="em-tel">📞 1588 - 2025</span>
+    </div>
+    <button class="em-close" onclick="document.getElementById('emergency-bar').style.display='none'">×</button>
+  </div>
+</div>

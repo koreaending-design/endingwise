@@ -1,0 +1,131 @@
+<!-- ============================================================
+  [13] TIMELINE - 사망 후 절차 타임라인
+  ============================================================
+  수정 가이드:
+    - .tl-stage 한 개 = 절차 단계 한 개
+    - 단계 추가/삭제: <div class="tl-stage"> 블록 복사/삭제
+    - 색상 단계: tl-1 (D-0 사망) → tl-7 (D+90 이후)
+============================================================ -->
+<section class="timeline-section">
+  <div class="container">
+    <div class="section-head">
+      <h2>⏱️ 사망 후 90일 — 해야 할 일을 단계별로 안내합니다</h2>
+      <p class="section-sub">정확한 시간순서대로, 혼란 없이. 필요한 서류와 담당 기관까지 한눈에.</p>
+    </div>
+
+    <div class="timeline-rail">
+      <!-- 1단계: D+0 -->
+      <div class="tl-stage tl-1">
+        <div class="tl-day">D+0</div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <h3>사망 확인 · 사망진단서 발급</h3>
+          <ul class="tl-tasks">
+            <li>의사 사망진단서 발급 (병원 1시간 내)</li>
+            <li>신분증·가족관계증명서 준비</li>
+            <li>장례식장·상조회사 동시 연락</li>
+          </ul>
+          <div class="tl-docs">📄 사망진단서, 가족관계증명서</div>
+        </div>
+      </div>
+
+      <!-- 2단계: D+1~2 -->
+      <div class="tl-stage tl-2">
+        <div class="tl-day">D+1~2</div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <h3>장례 준비 · 입관 · 빈소 설치</h3>
+          <ul class="tl-tasks">
+            <li>장례 형태 결정 (장례식장 /自宅장례)</li>
+            <li>염습 여부 결정 (전통 / 현대식)</li>
+            <li>장례 일정 3일 vs 5일</li>
+            <li>부고장 작성 · 발송</li>
+          </ul>
+          <div class="tl-docs">📄 부고문, 초상화</div>
+        </div>
+      </div>
+
+      <!-- 3단계: D+3~4 -->
+      <div class="tl-stage tl-3">
+        <div class="tl-day">D+3~4</div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <h3>장례 진행 · 발인</h3>
+          <ul class="tl-tasks">
+            <li>조문객 접대 · 제물 준비</li>
+            <li>성금 봉투 관리 (별도 가계부)</li>
+            <li>발인 · 화장장 or 매장 이동</li>
+          </ul>
+          <div class="tl-docs">📄 성금대장</div>
+        </div>
+      </div>
+
+      <!-- 4단계: D+5~7 -->
+      <div class="tl-stage tl-4">
+        <div class="tl-day">D+5~7</div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <h3>화장 or 매장 · 납골</h3>
+          <ul class="tl-tasks">
+            <li>화장 예약 (전국 화장장 30곳)</li>
+            <li>유골함 · 봉안당 신청</li>
+            <li>장지 매장 (3일 전 신고)</li>
+          </ul>
+          <div class="tl-docs">📄 매장허가서, 화장증명서</div>
+        </div>
+      </div>
+
+      <!-- 5단계: D+8~14 -->
+      <div class="tl-stage tl-5">
+        <div class="tl-day">D+8~14</div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <h3>사망신고 · 보험금 청구</h3>
+          <ul class="tl-tasks">
+            <li>관할 구청 사망신고 (14일 이내)</li>
+            <li>국민연금 · 건강보험 사망 급여</li>
+            <li>생명보험 · 손해보험 청구</li>
+            <li>회사 재직자 임금 정리</li>
+          </ul>
+          <div class="tl-docs">📄 사망진단서, 보험증권, 통장</div>
+        </div>
+      </div>
+
+      <!-- 6단계: D+30~60 -->
+      <div class="tl-stage tl-6">
+        <div class="tl-day">D+30~60</div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <h3>유품정리 · 상속 준비</h3>
+          <ul class="tl-tasks">
+            <li>주거지 유품 정리 (2~3주)</li>
+            <li>은행 · 증권사 동결 해제</li>
+            <li>가족회의 (상속 범위 확정)</li>
+            <li>상속포기 / 승인 결정 (3개월)</li>
+          </ul>
+          <div class="tl-docs">📄 가족회의록, 재산 목록</div>
+        </div>
+      </div>
+
+      <!-- 7단계: D+90 이후 -->
+      <div class="tl-stage tl-7">
+        <div class="tl-day">D+90<small>~</small></div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <h3>상속세 신고 · 마무리</h3>
+          <ul class="tl-tasks">
+            <li>상속세 신고 (6개월 이내)</li>
+            <li>부동산 · 금융자산 명의이전</li>
+            <li>추모 공간 조성 · 영구기관 결정</li>
+          </ul>
+          <div class="tl-docs">📄 상속세 신고서</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-cta">
+      <button class="btn-primary">📥 전체 절차 PDF 다운로드</button>
+      <button class="btn-ghost">📞 단계별 전문가 상담</button>
+    </div>
+  </div>
+</section>

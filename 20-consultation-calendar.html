@@ -1,0 +1,149 @@
+<!-- ============================================================
+  [20] CONSULTATION CALENDAR + EVENTS - 상담 캘린더 + 이벤트
+  ============================================================
+  수정 가이드:
+    - 왼쪽: 캘린더(날짜 슬롯은 단순 시각화용)
+    - 오른쪽: 이벤트 목록
+    - 이벤트 추가: <li class="ev-item"> 복사
+============================================================ -->
+<section class="calendar-event-section">
+  <div class="container">
+    <div class="section-head">
+      <h2>📅 무료 1:1 상담 + 진행 예정 이벤트</h2>
+      <p class="section-sub">전화·화상·방문, 원하는 방식으로 전문가와 연결됩니다.</p>
+    </div>
+
+    <div class="ce-grid">
+
+      <!-- ===== 캘린더 영역 ===== -->
+      <div class="cal-area">
+        <div class="cal-head">
+          <h3>2025년 1월 — 상담 가능 일정</h3>
+          <div class="cal-nav">
+            <button>‹</button>
+            <span>JANUARY</span>
+            <button>›</button>
+          </div>
+        </div>
+
+        <div class="cal-grid">
+          <div class="cal-dow">월</div><div class="cal-dow">화</div><div class="cal-dow">수</div>
+          <div class="cal-dow">목</div><div class="cal-dow">금</div><div class="cal-dow">토</div><div class="cal-dow">일</div>
+
+          <div class="cal-cell empty"></div>
+          <div class="cal-cell empty"></div>
+          <div class="cal-cell empty"></div>
+          <div class="cal-cell"><span class="day">1</span><span class="holiday">신정</span></div>
+          <div class="cal-cell"><span class="day">2</span></div>
+          <div class="cal-cell"><span class="day">3</span></div>
+          <div class="cal-cell"><span class="day">4</span></div>
+
+          <div class="cal-cell"><span class="day">5</span></div>
+          <div class="cal-cell full"><span class="day">6</span><span class="lbl">예약마감</span></div>
+          <div class="cal-cell"><span class="day">7</span><span class="slots">●○○</span></div>
+          <div class="cal-cell"><span class="day">8</span><span class="slots">○○○</span></div>
+          <div class="cal-cell full"><span class="day">9</span><span class="lbl">예약마감</span></div>
+          <div class="cal-cell"><span class="day">10</span><span class="slots">●●●</span></div>
+          <div class="cal-cell"><span class="day">11</span></div>
+
+          <div class="cal-cell"><span class="day">12</span><span class="slots">●○○</span></div>
+          <div class="cal-cell"><span class="day">13</span><span class="slots">○○○</span></div>
+          <div class="cal-cell full"><span class="day">14</span><span class="lbl">예약마감</span></div>
+          <div class="cal-cell"><span class="day">15</span><span class="slots">●○○</span></div>
+          <div class="cal-cell today"><span class="day">16</span><span class="lbl">오늘</span><span class="slots">●●●</span></div>
+          <div class="cal-cell"><span class="day">17</span><span class="slots">○○○</span></div>
+          <div class="cal-cell"><span class="day">18</span></div>
+
+          <div class="cal-cell"><span class="day">19</span><span class="slots">●●●</span></div>
+          <div class="cal-cell"><span class="day">20</span><span class="slots">○○○</span></div>
+          <div class="cal-cell"><span class="day">21</span><span class="slots">●○○</span></div>
+          <div class="cal-cell full"><span class="day">22</span><span class="lbl">예약마감</span></div>
+          <div class="cal-cell"><span class="day">23</span><span class="slots">●●●</span></div>
+          <div class="cal-cell"><span class="day">24</span><span class="slots">○○○</span></div>
+          <div class="cal-cell"><span class="day">25</span></div>
+
+          <div class="cal-cell"><span class="day">26</span><span class="slots">●○○</span></div>
+          <div class="cal-cell"><span class="day">27</span><span class="slots">●●●</span></div>
+          <div class="cal-cell"><span class="day">28</span><span class="slots">○○○</span></div>
+          <div class="cal-cell"><span class="day">29</span><span class="slots">●○○</span></div>
+          <div class="cal-cell"><span class="day">30</span><span class="slots">●●●</span></div>
+          <div class="cal-cell"><span class="day">31</span><span class="slots">○○○</span></div>
+          <div class="cal-cell empty"></div>
+        </div>
+
+        <div class="cal-legend">
+          <span><span class="dot-pos"></span> 예약 가능</span>
+          <span><span class="dot-today"></span> 오늘</span>
+          <span><span class="dot-full"></span> 예약 마감</span>
+        </div>
+
+        <button class="btn-primary cal-cta">📞 상담 신청하기 (30분 무료)</button>
+      </div>
+
+      <!-- ===== 이벤트 영역 ===== -->
+      <div class="event-area">
+        <h3 class="event-title">📌 진행 예정 이벤트</h3>
+        <ul class="ev-list">
+          <li class="ev-item">
+            <div class="ev-date">
+              <div class="ev-day">21</div>
+              <div class="ev-mon">JAN</div>
+            </div>
+            <div class="ev-info">
+              <span class="ev-cat">온라인 webinar</span>
+              <h4>2025 장례비용 절감 전략 공개</h4>
+              <p>권기 대표 · 19시~21시 · ZOOM</p>
+            </div>
+          </li>
+          <li class="ev-item">
+            <div class="ev-date ev-offline">
+              <div class="ev-day">25</div>
+              <div class="ev-mon">JAN</div>
+            </div>
+            <div class="ev-info">
+              <span class="ev-cat">오프라인 세미나</span>
+              <h4>엔딩노트 작성 워크숍 (무료)</h4>
+              <p>서울 종로 · 권기 대표 직접 지도 · 30명 한정</p>
+            </div>
+          </li>
+          <li class="ev-item">
+            <div class="ev-date">
+              <div class="ev-day">02</div>
+              <div class="ev-mon">FEB</div>
+            </div>
+            <div class="ev-info">
+              <span class="ev-cat">팝캐스트 라이브</span>
+              <h4>EP.50 — 호스피스, 어떻게 신청하나</h4>
+              <p>한지민 코디 게스트 · 유튜브 라이브</p>
+            </div>
+          </li>
+          <li class="ev-item">
+            <div class="ev-date ev-offline">
+              <div class="ev-day">15</div>
+              <div class="ev-mon">FEB</div>
+            </div>
+            <div class="ev-info">
+              <span class="ev-cat">세미나</span>
+              <h4>부모님 엔딩노트 함께 쓰기 (부산)</h4>
+              <p>부산 해운대 · 무료 · 50명 한정</p>
+            </div>
+          </li>
+          <li class="ev-item">
+            <div class="ev-date">
+              <div class="ev-day">01</div>
+              <div class="ev-mon">MAR</div>
+            </div>
+            <div class="ev-info">
+              <span class="ev-cat">정책 설명회</span>
+              <h4>2025 상속법 개정안 해설</h4>
+              <p>이수영 변호사 · 온라인 · Q&A 포함</p>
+            </div>
+          </li>
+        </ul>
+
+        <a href="#" class="more-link">전체 이벤트 보기 →</a>
+      </div>
+
+    </div>
+  </div>
+</section>

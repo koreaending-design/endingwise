@@ -1,0 +1,62 @@
+<!-- ============================================================
+  [11] COST DASHBOARD - 비용 대시보드 (인터랙티브)
+  ============================================================
+  수정 가이드:
+    - 4개 비용 카드 (.cost-card)의 값·라벨 수정 가능
+    - 막대 그래프: .bar-row 의 % 너비값과 라벨 수정
+    - 인터랙티브: main.js 의 #region-select 변경 시 그래프 업데이트
+============================================================ -->
+<section class="cost-dashboard">
+  <div class="container">
+    <div class="section-head">
+      <h2>📊 2025 엔딩 비용 대시보드 — 전국 실시간 데이터</h2>
+      <select id="region-select" class="region-select">
+        <option>전국 평균</option>
+        <option>서울</option>
+        <option>경기</option>
+        <option>부산</option>
+        <option>대구</option>
+        <option>광주</option>
+        <option>대전</option>
+      </select>
+    </div>
+
+    <div class="cost-grid">
+      <div class="cost-card">
+        <div class="cost-cat">장례 평균</div>
+        <div class="cost-val">1,150<span>만원</span></div>
+        <div class="cost-trend trend-up">▲ 8.2% YoY</div>
+      </div>
+      <div class="cost-card">
+        <div class="cost-cat">유품정리</div>
+        <div class="cost-val">220<span>만원</span></div>
+        <div class="cost-trend trend-up">▲ 5.1% YoY</div>
+      </div>
+      <div class="cost-card">
+        <div class="cost-cat">상조 월회비</div>
+        <div class="cost-val">3.8<span>만원</span></div>
+        <div class="cost-trend trend-dn">▼ 1.4% YoY</div>
+      </div>
+      <div class="cost-card">
+        <div class="cost-cat">장지 (평균)</div>
+        <div class="cost-val">850<span>만원</span></div>
+        <div class="cost-trend trend-up">▲ 12.0% YoY</div>
+      </div>
+    </div>
+
+    <div class="bar-chart">
+      <h3 class="chart-title">장례 항목별 평균 지출 비중</h3>
+      <div class="bar-row"><div class="bar-lbl">장례식장</div><div class="bar-track"><div class="bar-fill" style="width:32%">32%</div></div><div class="bar-val">368만원</div></div>
+      <div class="bar-row"><div class="bar-lbl">장례지도사</div><div class="bar-track"><div class="bar-fill" style="width:18%">18%</div></div><div class="bar-val">207만원</div></div>
+      <div class="bar-row"><div class="bar-lbl">염습/시신처리</div><div class="bar-track"><div class="bar-fill" style="width:14%">14%</div></div><div class="bar-val">161만원</div></div>
+      <div class="bar-row"><div class="bar-lbl">매장/화장</div><div class="bar-track"><div class="bar-fill" style="width:15%">15%</div></div><div class="bar-val">173만원</div></div>
+      <div class="bar-row"><div class="bar-lbl">장지/봉안</div><div class="bar-track"><div class="bar-fill" style="width:12%">12%</div></div><div class="bar-val">138만원</div></div>
+      <div class="bar-row"><div class="bar-lbl">기타 (제물·음식)</div><div class="bar-track"><div class="bar-fill" style="width:9%">9%</div></div><div class="bar-val">103만원</div></div>
+    </div>
+
+    <div class="dashboard-foot">
+      <span>📅 데이터 기준: 2025.01.15 · 표본 12,847건</span>
+      <a href="#">상세 분석 리포트 다운로드 →</a>
+    </div>
+  </div>
+</section>

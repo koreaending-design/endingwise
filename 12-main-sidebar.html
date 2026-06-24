@@ -1,0 +1,85 @@
+<!-- ============================================================
+  [12] MAIN + SIDEBAR - 전문가 소개 + 사이드바
+  ============================================================
+  수정 가이드:
+    - 왼쪽: .expert-profile (전문가 카드)
+    - 오른쪽 sidebar: 인기기사 / 서비스 / 뉴스레터
+    - sidebar 항목 추가: <li> 줄 복사
+============================================================ -->
+<section class="main-grid-section">
+  <div class="container">
+    <div class="main-grid">
+
+      <!-- ===== 메인 영역: 전문가 ===== -->
+      <div class="main-area">
+        <div class="expert-profile">
+          <div class="expert-photo">
+            <div class="photo-circle">KK</div>
+            <div class="cert-list">
+              <span class="cert-pill">K-ELSA 대표</span>
+              <span class="cert-pill">1급 장례지도사</span>
+              <span class="cert-pill">종활 코디</span>
+            </div>
+          </div>
+          <div class="expert-info">
+            <h2>엔딩 전문가 — <span style="color:var(--accent);">권기 대표</span>가 직접 검증합니다</h2>
+            <p class="expert-bio">현장 20년, 5,000건 이상의 장례·유품정리를 직접 진행한 K-ELSA 대표 권기 Kim Kwon-ki. <strong>엔딩와이즈의 모든 정보는 권기 대표와 30명의 자문위원단이 직접 검증·책임집니다.</strong></p>
+            <div class="expert-quote">
+              "人生의 마무리를 존엄하게 — 그저 정보만이 아니라, 곁에 서는 사람이 되겠습니다."
+            </div>
+            <div class="expert-cta">
+              <button class="btn-primary">1:1 상담 신청</button>
+              <button class="btn-ghost">전문가 칼럼 보기</button>
+            </div>
+            <div class="expert-stats">
+              <div><strong>20<small>년</small></strong><span>현장 경력</span></div>
+              <div><strong>5,000<small>+</small></strong><span>진행 건수</span></div>
+              <div><strong>30<small>명</small></strong><span>자문위원단</span></div>
+              <div><strong>98<small>%</small></strong><span>만족도</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== 사이드바 ===== -->
+      <aside class="sidebar">
+
+        <!-- 인기 기사 위젯 -->
+        <div class="widget widget-popular">
+          <h3 class="widget-title">🔥 실시간 인기 기사</h3>
+          <ol class="popular-list">
+            <li><span class="rank">1</span><a href="#">2025 장례비용 분석 — 평균 1,150만원</a></li>
+            <li><span class="rank">2</span><a href="#">유품정리 업체 8가지 사기 수법</a></li>
+            <li><span class="rank">3</span><a href="#">상속 포기 3개월 내 신청 방법</a></li>
+            <li><span class="rank">4</span><a href="#">사전장례의향서 무료 다운로드</a></li>
+            <li><span class="rank">5</span><a href="#">홀로 계신 부모님 안전 IoT 5종</a></li>
+            <li><span class="rank">6</span><a href="#">상조 해약 환급금 계산기</a></li>
+            <li><span class="rank">7</span><a href="#">고독사 신고 의무와 절차</a></li>
+            <li><span class="rank">8</span><a href="#">종활 실천 가이드 1편</a></li>
+          </ol>
+        </div>
+
+        <!-- 서비스 바로가기 -->
+        <div class="widget widget-services">
+          <h3 class="widget-title">⚡ 서비스 바로가기</h3>
+          <a class="svc-link" href="#"><span>📋</span> 엔딩노트 작성 가이드<span>→</span></a>
+          <a class="svc-link" href="#"><span>📞</span> 24시간 장례 상조 상담<span>→</span></a>
+          <a class="svc-link" href="#"><span>💰</span> 상조 해약 환급금 계산기<span>→</span></a>
+          <a class="svc-link" href="#"><span>🗺️</span> 전국 장지 찾기<span>→</span></a>
+          <a class="svc-link" href="#"><span>🏥</span> 호스피스 신청 안내<span>→</span></a>
+          <a class="svc-link" href="#"><span>📖</span> 사전장례의향서 양식<span>→</span></a>
+        </div>
+
+        <!-- 사이드바 뉴스레터 -->
+        <div class="widget widget-newsletter-side">
+          <h3 class="widget-title">📨 매주 받아보는 <br>엔딩 뉴스레터</h3>
+          <p>주 1회, 가장 중요한 종료(終活) 이슈만 골라 보내드립니다.</p>
+          <input type="email" placeholder="이메일 주소">
+          <button>무료 구독하기</button>
+          <div class="privacy-note">구독자 23,000+ · 언제 해지 가능</div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
